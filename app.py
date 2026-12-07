@@ -118,6 +118,9 @@ collection.add(
     documents=documents,
     metadatas=metadatas,
     ids=ids
+    selectedfiles=s.files
+    streambatch=s.stream
+    selectedstream=stream.file
 )
 
 
