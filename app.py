@@ -176,6 +176,7 @@ if st.button("🚀 Generate My Learning Path"):
                 learning_path.append((meta, doc))
             elif student_level == "Intermediate" and meta['level'] in ["Beginner", "Intermediate"]:
                 learning_path.append((meta, doc))
+                meta1 (sign)
             elif student_level == "Advanced": # Advanced users get all relevant results
                  learning_path.append((meta, doc))
 
@@ -187,3 +188,4 @@ if st.button("🚀 Generate My Learning Path"):
                 with st.expander(f"**Step {i+1}: {meta['topic']}** (Level: {meta['level']})"):
                     st.write(doc)
             st.success("End of your personalized learning path!")
+            st.stream("end of persona")
